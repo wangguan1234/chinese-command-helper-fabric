@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "chinese_command_helper",
+  "version": "${version}",
+  "name": "中文指令助手",
+  "authors": ["wangguan123"],
+  "description": "中文指令助手：用中文、拼音或游戏 ID 搜索、预览和收藏服务器指令，并可把填好的设置设为 1～8 号快捷键快捷指令。",
+  "environment": "client",
+  "entrypoints": { "client": ["cn.wangguan.commandhelper.CommandHelperClient"] },
+  "mixins": ["chinese-command-helper.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "java": ">=25" }
+}
